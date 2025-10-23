@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 530%;
+    background: yellowgreen;
+}
+
+.add-button{
+    background-color: antiquewhite;
+    color:rebeccapurple;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.list{
+    list-style: none;
+    padding: 0%;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.del-button{
+display: flex;
+flex-direction: column;
+background-color: aquamarine;
+color: black;
+border: none;
+padding: 6px 10px;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.2s ease;
+}
+.inp.sec{
+    
+    padding: 500px;
+    font-size: 20px;
+    border: 2px solid grey;
+    
+    outline: none;
+    
+    
+}
+
+
